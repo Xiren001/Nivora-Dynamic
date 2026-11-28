@@ -129,13 +129,11 @@
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
             "image_override_1_value": "Gold",
-            "image_override_1_image": "shopify://shop_images/1_57175374-5f0c-45f6-9928-08ccf8df56b9.png",
             "image_override_2_value": "Silber",
-            "image_override_2_image": "shopify://shop_images/7.png",
-            "image_override_3_value": "",
-            "image_override_4_value": "",
-            "image_override_5_value": "",
-            "image_override_6_value": "",
+            "image_override_3_value": "Standard Gift Box",
+            "image_override_4_value": "Premium Walnut Box",
+            "image_override_5_value": "Standard-Geschenkbox",
+            "image_override_6_value": "Premium-Walnussbox",
             "image_override_7_value": "",
             "image_override_8_value": "",
             "birthstone_style_enable": true,
@@ -153,7 +151,13 @@
             "birthstone_image_9": "shopify://shop_images/gem_09.png",
             "birthstone_image_10": "shopify://shop_images/gem_10.png",
             "birthstone_image_11": "shopify://shop_images/gem_11.png",
-            "birthstone_image_12": "shopify://shop_images/gem_12.png"
+            "birthstone_image_12": "shopify://shop_images/gem_12.png",
+            "image_override_1_image": "shopify://shop_images/imgi_244_a_64HX_HER-N124_IMG_V1_T1.png",
+            "image_override_2_image": "shopify://shop_images/imgi_243_a_r0I9_e3462368-736d-41d1-829f-100d216ecbea.png",
+            "image_override_3_image": "shopify://shop_images/White_Jewelry_Box_with_Velvet_Interior.png",
+            "image_override_4_image": "shopify://shop_images/Walnut_Keepsake_Box_on_White.png",
+            "image_override_5_image": "shopify://shop_images/White_Jewelry_Box_with_Velvet_Interior.png",
+            "image_override_6_image": "shopify://shop_images/Walnut_Keepsake_Box_on_White.png"
           }
         },
         "buy_buttons_KqEWkh": {
