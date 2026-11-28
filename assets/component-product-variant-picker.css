@@ -472,3 +472,45 @@ variant-selects {
   }
 }
 /* End YMQ image swatches */
+
+/* YMQ image swatches: numbered step badge continuing after the image picker steps */
+.product__info-container {
+  counter-reset: image-picker-step;
+}
+
+.image-picker__legend,
+.ymq-options-box:has(.ymq-option-swatches-item) .ymq-option-title {
+  counter-increment: image-picker-step;
+}
+
+.ymq-options-box:has(.ymq-option-swatches-item) .ymq-option-title {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.8rem;
+}
+
+.ymq-options-box:has(.ymq-option-swatches-item) .ymq-option-title::before {
+  content: counter(image-picker-step);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  background-color: var(--image-picker-accent, #a8864f);
+  color: #fff;
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+@media screen and (max-width: 749px) {
+  .ymq-options-box:has(.ymq-option-swatches-item) .ymq-option-title::before {
+    width: 2rem;
+    height: 2rem;
+    font-size: 1.1rem;
+  }
+}
+/* End YMQ step badge */
