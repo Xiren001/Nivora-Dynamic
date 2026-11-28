@@ -514,3 +514,16 @@ variant-selects {
   }
 }
 /* End YMQ step badge */
+
+/* YMQ image swatch hover preview: white box */
+body [data-tippy-root]:not(.admin-tooltip) .tippy-box:has(.ymq-option-swatches-tooltip) {
+  background-color: #fff !important;
+  color: rgb(var(--color-foreground)) !important;
+  border: 0.1rem solid #e5e5e5;
+  border-radius: 0.8rem;
+}
+
+body [data-tippy-root]:not(.admin-tooltip) .tippy-box:has(.ymq-option-swatches-tooltip) .tippy-arrow {
+  color: #fff;
+}
+/* End YMQ hover preview */
