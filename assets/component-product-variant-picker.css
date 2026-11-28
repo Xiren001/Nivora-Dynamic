@@ -382,3 +382,93 @@ variant-selects {
   }
 }
 /* End custom styles for Image display type */
+
+/* YMQ app image swatches: match the image variant picker cards */
+.ymq-options-box:has(.ymq-option-swatches-item) .ymq-option-title {
+  margin-bottom: 1.2rem;
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: rgb(var(--color-foreground));
+}
+
+.ymq-options-box .ymq-option-value-item .ymq-option-label {
+  width: 100%;
+}
+
+.ymq-options-box .ymq-option-swatches-item,
+.ymq-options-box .ymq-option-value-items-scroll-0 .ymq-option-swatches-item {
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.4rem;
+  padding: 0.6rem;
+  border: 0.1rem solid #e5e5e5;
+  outline: none;
+  border-radius: var(--image-picker-radius, 0.8rem);
+  background-color: #fff;
+  transition: border-color var(--duration-short) ease;
+}
+
+.ymq-options-box .ymq-option-swatches-input:not(:checked) + .ymq-option-swatches-item:hover {
+  border-color: #bfbfbf;
+}
+
+.ymq-options-box .ymq-option-swatches-input:checked + .ymq-option-swatches-item {
+  border-color: var(--image-picker-accent, #a8864f);
+  outline: none;
+}
+
+.ymq-options-box .ymq-option-swatches-input:disabled + .ymq-option-swatches-item,
+.ymq-options-box.ymq-option-max-reached .ymq-option-swatches-input:not(:checked) + .ymq-option-swatches-item,
+.ymq-options-box .ymq-option-max-reached .ymq-option-swatches-input:not(:checked) + .ymq-option-swatches-item {
+  border-color: #e5e5e5;
+  outline: none;
+  opacity: 0.5;
+}
+
+.ymq-options-box .ymq-option-swatches-image-container {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  padding: 0.4rem;
+  border-radius: calc(var(--image-picker-radius, 0.8rem) * 0.6);
+  background-color: rgba(var(--color-foreground), 0.04);
+}
+
+.ymq-options-box .ymq-option-swatches-image-container .ymq-option-swatches-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 0;
+  object-fit: contain;
+}
+
+.ymq-options-box .ymq-option-checkmark {
+  display: none !important;
+}
+
+.ymq-options-box .ymq-option-swatches-label {
+  padding: 0;
+  font-size: var(--image-picker-font-size, 1.4rem);
+  line-height: 1.3;
+  color: rgb(var(--color-foreground));
+}
+
+.ymq-options-box .ymq-option-swatches-input:checked + .ymq-option-swatches-item .ymq-option-swatches-label {
+  font-weight: 600;
+}
+
+@media screen and (max-width: 749px) {
+  .ymq-options-box:has(.ymq-option-swatches-item) .ymq-option-title {
+    font-size: 1.4rem;
+  }
+
+  .ymq-options-box .ymq-option-swatches-item,
+  .ymq-options-box .ymq-option-value-items-scroll-0 .ymq-option-swatches-item {
+    padding: 0.4rem;
+  }
+
+  .ymq-options-box .ymq-option-swatches-image-container {
+    padding: 0.2rem;
+  }
+}
+/* End YMQ image swatches */
