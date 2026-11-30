@@ -374,8 +374,8 @@
       <script src="{{ 'cart-drawer.js' | asset_url }}" defer="defer"></script>
     {%- endif -%}
 
-    {%- comment -%} Commslayer chat bubble: show only on the Track Your Order page (/apps/parcelpanel, any language prefix) {%- endcomment -%}
-    {%- unless request.path contains '/apps/parcelpanel' -%}
+    {%- comment -%} Commslayer chat bubble: show only on the Track Your Order page (/apps/parcelpanel, any language prefix) and the Contact page (page.contact template) {%- endcomment -%}
+    {%- unless request.path contains '/apps/parcelpanel' or template.suffix == 'contact' -%}
       <style>
         .woot--bubble-holder,
         .woot-widget-holder,
