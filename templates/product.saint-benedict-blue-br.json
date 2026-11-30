@@ -150,7 +150,11 @@
             "image_override_5_value": "",
             "image_override_6_value": "",
             "image_override_7_value": "",
-            "image_override_8_value": ""
+            "image_override_8_value": "",
+            "birthstone_style_enable": false,
+            "birthstone_option_keywords": "",
+            "birthstone_columns_desktop": 4,
+            "birthstone_columns_mobile": 4
           }
         },
         "buy_buttons_KqEWkh": {
@@ -366,7 +370,9 @@
             "background_color": "#ffffff",
             "text_color": "#333333",
             "show_top_divider": true,
-            "show_bottom_divider": true
+            "show_bottom_divider": true,
+            "image": "shopify://shop_images/Faithfullyenhancedbeadsandsilvercharms-2.png",
+            "mobile_image": "shopify://shop_images/Faithfullyenhancedbeadsandsilvercharms-2.png"
           },
           "blocks": {}
         }
@@ -532,10 +538,8 @@
     },
     "ugc_marquee_kbhJmd": {
       "type": "ugc-marquee",
-      "blocks": {},
-      "block_order": [],
       "custom_css": [
-        ".section-ugc-marquee{padding: 40px 0 }"
+        ".section-ugc-marquee {padding: 40px 0;}"
       ],
       "name": "UGC strip",
       "settings": {
@@ -564,7 +568,7 @@
         "gap_mobile": 10,
         "border_radius": 12,
         "border": false,
-        "border_color": "#E5E5E5",
+        "border_color": "#e5e5e5",
         "shadow": false,
         "hover_effect": "zoom",
         "grayscale": false,
@@ -578,7 +582,77 @@
         "padding_top_mobile": 40,
         "padding_bottom_mobile": 40,
         "enable_lightbox": true
-      }
+      },
+      "blocks": {
+        "media_YjhF7A": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_alexandria.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_G8Xggz": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_billo.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_64pKWw": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_nicole.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_pQJB9H": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_lexie.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_99LTbB": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_bianca.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_FfrGt3": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_kathy.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "media_YjhF7A",
+        "media_G8Xggz",
+        "media_64pKWw",
+        "media_pQJB9H",
+        "media_99LTbB",
+        "media_FfrGt3"
+      ]
     }
   },
   "order": [

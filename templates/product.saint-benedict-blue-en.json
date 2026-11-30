@@ -143,6 +143,10 @@
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
+            "birthstone_style_enable": false,
+            "birthstone_option_keywords": "",
+            "birthstone_columns_desktop": 4,
+            "birthstone_columns_mobile": 4,
             "image_override_1_value": "",
             "image_override_2_value": "",
             "image_override_3_value": "",
@@ -160,6 +164,15 @@
             "show_gift_card_recipient": true,
             "elegant_button": true,
             "add_to_cart_label": ""
+          }
+        },
+        "collapsible_tab_matsz1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Materials & Size",
+            "icon": "ruler",
+            "content": "<ul><li><strong>Stones:</strong> 8mm natural blue sodalite</li><li><strong>Accents:</strong> 10mm pearls and silver-tone spacer beads</li><li><strong>Charms:</strong> Saint Benedict crucifix and Miraculous Medal</li><li><strong>Fit:</strong> 6.5\" (16.5 cm) stretch bracelet, slips on easily</li><li><strong>Construction:</strong> Flexible stretch cord for comfortable everyday wear</li><li><strong>Note:</strong> Natural stones and pearls vary in color and pattern, so each bracelet is unique</li></ul>",
+            "page": ""
           }
         },
         "collapsible_tab_8ncE3A": {
@@ -191,15 +204,6 @@
             "media_3_video_url": "",
             "media_3_position": 3,
             "media_autoplay": true
-          }
-        },
-        "collapsible_tab_matsz1": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Materials & Size",
-            "icon": "ruler",
-            "content": "<ul><li><strong>Stones:</strong> 8mm natural blue sodalite</li><li><strong>Accents:</strong> 10mm pearls and silver-tone spacer beads</li><li><strong>Charms:</strong> Saint Benedict crucifix and Miraculous Medal</li><li><strong>Fit:</strong> 6.5\" (16.5 cm) stretch bracelet, slips on easily</li><li><strong>Construction:</strong> Flexible stretch cord for comfortable everyday wear</li><li><strong>Note:</strong> Natural stones and pearls vary in color and pattern, so each bracelet is unique</li></ul>",
-            "page": ""
           }
         }
       },
@@ -271,6 +275,124 @@
         "enable_video_looping": false,
         "padding_top": 52,
         "padding_bottom": 12
+      }
+    },
+    "ugc_marquee_kbhJmd": {
+      "type": "ugc-marquee",
+      "blocks": {
+        "media_YjhF7A": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_alexandria.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_G8Xggz": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_billo.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_64pKWw": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_nicole.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_pQJB9H": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_lexie.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_99LTbB": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_bianca.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        },
+        "media_FfrGt3": {
+          "type": "media",
+          "settings": {
+            "video": "shopify://files/videos/creator_kathy.mp4",
+            "alt": "",
+            "link": "",
+            "caption": "",
+            "product": ""
+          }
+        }
+      },
+      "block_order": [
+        "media_YjhF7A",
+        "media_G8Xggz",
+        "media_64pKWw",
+        "media_pQJB9H",
+        "media_99LTbB",
+        "media_FfrGt3"
+      ],
+      "custom_css": [
+        ".section-ugc-marquee {padding: 40px 0;}"
+      ],
+      "name": "UGC strip",
+      "settings": {
+        "heading": "<p>Seen in action on our<br/>300.000+ happy customers</p>",
+        "subheading": "",
+        "heading_font": "heading",
+        "heading_custom_font": "assistant_n4",
+        "heading_size_desktop": 40,
+        "heading_size_mobile": 28,
+        "heading_weight": "theme",
+        "heading_letter_spacing": -2,
+        "heading_line_height": 1.1,
+        "heading_color": "",
+        "heading_alignment": "center",
+        "heading_spacing": 20,
+        "speed_desktop": 40,
+        "speed_mobile": 30,
+        "direction": "left",
+        "pause_on_hover": true,
+        "enable_drag": true,
+        "second_row": false,
+        "aspect_ratio": "9-16",
+        "image_width_desktop": 240,
+        "image_width_mobile": 160,
+        "gap_desktop": 16,
+        "gap_mobile": 10,
+        "border_radius": 12,
+        "border": false,
+        "border_color": "#e5e5e5",
+        "shadow": false,
+        "hover_effect": "zoom",
+        "grayscale": false,
+        "color_scheme": "",
+        "background_color": "",
+        "max_width": "full",
+        "edge_fade": true,
+        "fade_width": 80,
+        "padding_top_desktop": 60,
+        "padding_bottom_desktop": 60,
+        "padding_top_mobile": 40,
+        "padding_bottom_mobile": 40,
+        "enable_lightbox": true
       }
     },
     "image_with_text_G8zpBF": {
@@ -352,6 +474,8 @@
         "ai_gen_block_3ae7b4f_fG8eP8": {
           "type": "ai_gen_block_3ae7b4f",
           "settings": {
+            "image": "shopify://shop_images/Faithfullyenhancedbeadsandsilvercharms-2.png",
+            "mobile_image": "shopify://shop_images/Faithfullyenhancedbeadsandsilvercharms-2.png",
             "eyebrow": "Made to pray with",
             "heading": "A Decade of Faith, Always at Her Wrist",
             "body": "<p>Imagine her face when she slips on a rosary she can carry everywhere. It's more than a bracelet, it's a quiet promise of protection and faith she can hold every day.</p>",
@@ -529,56 +653,6 @@
       ],
       "name": "Sticky add to cart",
       "settings": {}
-    },
-    "ugc_marquee_kbhJmd": {
-      "type": "ugc-marquee",
-      "blocks": {},
-      "block_order": [],
-      "custom_css": [
-        ".section-ugc-marquee{padding: 40px 0 }"
-      ],
-      "name": "UGC strip",
-      "settings": {
-        "heading": "<p>Seen in action on our<br/>300.000+ happy customers</p>",
-        "subheading": "",
-        "heading_font": "heading",
-        "heading_custom_font": "assistant_n4",
-        "heading_size_desktop": 40,
-        "heading_size_mobile": 28,
-        "heading_weight": "theme",
-        "heading_letter_spacing": -2,
-        "heading_line_height": 1.1,
-        "heading_color": "",
-        "heading_alignment": "center",
-        "heading_spacing": 20,
-        "speed_desktop": 40,
-        "speed_mobile": 30,
-        "direction": "left",
-        "pause_on_hover": true,
-        "enable_drag": true,
-        "second_row": false,
-        "aspect_ratio": "9-16",
-        "image_width_desktop": 240,
-        "image_width_mobile": 160,
-        "gap_desktop": 16,
-        "gap_mobile": 10,
-        "border_radius": 12,
-        "border": false,
-        "border_color": "#E5E5E5",
-        "shadow": false,
-        "hover_effect": "zoom",
-        "grayscale": false,
-        "color_scheme": "",
-        "background_color": "",
-        "max_width": "full",
-        "edge_fade": true,
-        "fade_width": 80,
-        "padding_top_desktop": 60,
-        "padding_bottom_desktop": 60,
-        "padding_top_mobile": 40,
-        "padding_bottom_mobile": 40,
-        "enable_lightbox": true
-      }
     }
   },
   "order": [
