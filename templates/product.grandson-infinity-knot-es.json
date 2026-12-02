@@ -137,8 +137,8 @@
             "image_style_accent_color": "#a8864f",
             "image_style_border_radius": 8,
             "image_style_columns": "2",
-            "image_style_columns_step_1": "default",
-            "image_style_columns_step_2": "default",
+            "image_style_columns_step_1": "3",
+            "image_style_columns_step_2": "3",
             "image_style_columns_step_3": "default",
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
@@ -147,12 +147,19 @@
             "image_override_2_value": "Negro",
             "image_override_3_value": "Oro blanco 14K",
             "image_override_4_value": "Caja estándar",
-            "image_override_4_image": "shopify://shop_images/gf.avif",
+            "image_override_4_image": "shopify://shop_images/imgi_244_standard_black_box_variant_image.png",
             "image_override_5_value": "Caja LED de lujo",
             "image_override_6_value": "",
             "image_override_7_value": "",
             "image_override_8_value": "",
-            "image_override_5_image": "shopify://shop_images/Untitled_design_10_357635d4-07d2-4d89-ae62-789ff4d08a83.webp"
+            "image_override_5_image": "shopify://shop_images/imgi_245_LED_new_version_ecc0b35d-1c12-4b46-b7bc-19749e13e6e9.png",
+            "birthstone_style_enable": false,
+            "birthstone_option_keywords": "",
+            "birthstone_columns_desktop": 4,
+            "birthstone_columns_mobile": 4,
+            "image_override_1_image": "shopify://shop_images/Braided_Leather_Infinity_Knot_Bracelet.png",
+            "image_override_2_image": "shopify://shop_images/Glossy_Black_Infinity_Knot_Bracelet.png",
+            "image_override_3_image": "shopify://shop_images/Polished_Silver_Knot_Leather_Bracelet.png"
           }
         },
         "buy_buttons_KqEWkh": {
@@ -368,7 +375,9 @@
             "background_color": "#ffffff",
             "text_color": "#333333",
             "show_top_divider": true,
-            "show_bottom_divider": true
+            "show_bottom_divider": true,
+            "image": "shopify://shop_images/imgi_241_GS-B28creamcv2.png",
+            "mobile_image": "shopify://shop_images/imgi_241_GS-B28creamcv2.png"
           },
           "blocks": {}
         }

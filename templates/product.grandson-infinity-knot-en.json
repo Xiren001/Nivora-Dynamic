@@ -137,22 +137,29 @@
             "image_style_accent_color": "#a8864f",
             "image_style_border_radius": 8,
             "image_style_columns": "2",
-            "image_style_columns_step_1": "default",
-            "image_style_columns_step_2": "default",
+            "image_style_columns_step_1": "3",
+            "image_style_columns_step_2": "3",
             "image_style_columns_step_3": "default",
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
+            "birthstone_style_enable": false,
+            "birthstone_option_keywords": "",
+            "birthstone_columns_desktop": 4,
+            "birthstone_columns_mobile": 4,
             "image_override_1_value": "Silver",
+            "image_override_1_image": "shopify://shop_images/Braided_Leather_Infinity_Knot_Bracelet.png",
             "image_override_2_value": "Black",
+            "image_override_2_image": "shopify://shop_images/Glossy_Black_Infinity_Knot_Bracelet.png",
             "image_override_3_value": "14K White Gold",
+            "image_override_3_image": "shopify://shop_images/Polished_Silver_Knot_Leather_Bracelet.png",
             "image_override_4_value": "Standard Box",
-            "image_override_4_image": "shopify://shop_images/gf.avif",
+            "image_override_4_image": "shopify://shop_images/imgi_244_standard_black_box_variant_image.png",
             "image_override_5_value": "Luxury LED Box",
+            "image_override_5_image": "shopify://shop_images/imgi_245_LED_new_version_ecc0b35d-1c12-4b46-b7bc-19749e13e6e9.png",
             "image_override_6_value": "",
             "image_override_7_value": "",
-            "image_override_8_value": "",
-            "image_override_5_image": "shopify://shop_images/Untitled_design_10_357635d4-07d2-4d89-ae62-789ff4d08a83.webp"
+            "image_override_8_value": ""
           }
         },
         "buy_buttons_KqEWkh": {
@@ -162,6 +169,15 @@
             "show_gift_card_recipient": true,
             "elegant_button": true,
             "add_to_cart_label": ""
+          }
+        },
+        "collapsible_tab_matsz1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Materials & Size",
+            "icon": "ruler",
+            "content": "<ul><li><strong>Design:</strong> Multi-layer braided bracelet joined by an infinity knot</li><li><strong>Style:</strong> Silver, Black or 14K White Gold plated</li><li><strong>Size:</strong> Youth 7.5″ (slim wrist), Adult 8.3″ (fits most men), Max 9″ (larger wrist). Not sure? Choose Adult.</li><li><strong>Gift Box:</strong> Standard Box or Luxury LED Box</li></ul>",
+            "page": ""
           }
         },
         "collapsible_tab_8ncE3A": {
@@ -193,15 +209,6 @@
             "media_3_video_url": "",
             "media_3_position": 3,
             "media_autoplay": true
-          }
-        },
-        "collapsible_tab_matsz1": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Materials & Size",
-            "icon": "ruler",
-            "content": "<ul><li><strong>Design:</strong> Multi-layer braided bracelet joined by an infinity knot</li><li><strong>Style:</strong> Silver, Black or 14K White Gold plated</li><li><strong>Size:</strong> Youth 7.5″ (slim wrist), Adult 8.3″ (fits most men), Max 9″ (larger wrist). Not sure? Choose Adult.</li><li><strong>Gift Box:</strong> Standard Box or Luxury LED Box</li></ul>",
-            "page": ""
           }
         }
       },
@@ -354,6 +361,8 @@
         "ai_gen_block_3ae7b4f_fG8eP8": {
           "type": "ai_gen_block_3ae7b4f",
           "settings": {
+            "image": "shopify://shop_images/imgi_241_GS-B28creamcv2.png",
+            "mobile_image": "shopify://shop_images/imgi_241_GS-B28creamcv2.png",
             "eyebrow": "Made to hold close",
             "heading": "A Bond That Can Never Come Undone",
             "body": "<p>Imagine his face when he opens a bracelet that reminds him how proud you are of him. It's more than a gift, it's a reminder he can wear every day that you're always with him.</p>",
