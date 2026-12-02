@@ -524,7 +524,8 @@ variant-selects {
 }
 
 .ymq-options-box .ymq-option-button-input:checked + .ymq-option-button-content {
-  border-color: var(--image-picker-accent, #a8864f);
+  /* !important: the YMQ app stylesheet removes the border on the checked button */
+  border: 0.1rem solid var(--image-picker-accent, #a8864f) !important;
   outline: none;
   background-color: #fff;
   color: rgb(var(--color-foreground));
