@@ -143,12 +143,12 @@
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
-            "image_override_1_value": "Silver",
-            "image_override_2_value": "Black",
-            "image_override_3_value": "14K White Gold",
-            "image_override_4_value": "Standard Box",
+            "image_override_1_value": "Plata",
+            "image_override_2_value": "Negro",
+            "image_override_3_value": "Oro blanco 14K",
+            "image_override_4_value": "Caja estándar",
             "image_override_4_image": "shopify://shop_images/gf.avif",
-            "image_override_5_value": "Luxury LED Box",
+            "image_override_5_value": "Caja LED de lujo",
             "image_override_6_value": "",
             "image_override_7_value": "",
             "image_override_8_value": "",
@@ -200,7 +200,7 @@
           "settings": {
             "heading": "Materiales y medidas",
             "icon": "ruler",
-            "content": "<ul><li><strong>Diseño:</strong> Pulsera trenzada de varias capas unida por un nudo infinito</li><li><strong>Estilo:</strong> Plata, negro o bañada en oro blanco de 14 K</li><li><strong>Talla:</strong> Youth 7,5″ (muñeca fina), Adult 8,3″ (sirve a la mayoría de hombres), Max 9″ (muñeca más ancha). ¿No estás seguro? Elige Adult.</li><li><strong>Caja de regalo:</strong> Caja estándar o caja de lujo con LED</li></ul>",
+            "content": "<ul><li><strong>Diseño:</strong> Pulsera trenzada de varias capas unida por un nudo infinito</li><li><strong>Estilo:</strong> Plata, negro u oro blanco 14K</li><li><strong>Talla:</strong> Juvenil 19 cm (muñeca fina), Adulto 21 cm (sirve a la mayoría de hombres), Máx. 23 cm (muñeca más ancha). ¿No estás seguro? Elige Adulto.</li><li><strong>Caja:</strong> Caja estándar o caja LED de lujo</li></ul>",
             "page": ""
           }
         }

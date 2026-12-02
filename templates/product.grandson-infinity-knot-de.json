@@ -143,12 +143,12 @@
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
-            "image_override_1_value": "Silver",
-            "image_override_2_value": "Black",
-            "image_override_3_value": "14K White Gold",
-            "image_override_4_value": "Standard Box",
+            "image_override_1_value": "Silber",
+            "image_override_2_value": "Schwarz",
+            "image_override_3_value": "14K Weißgold",
+            "image_override_4_value": "Standardbox",
             "image_override_4_image": "shopify://shop_images/gf.avif",
-            "image_override_5_value": "Luxury LED Box",
+            "image_override_5_value": "Luxus-LED-Box",
             "image_override_6_value": "",
             "image_override_7_value": "",
             "image_override_8_value": "",
@@ -200,7 +200,7 @@
           "settings": {
             "heading": "Material & Größe",
             "icon": "ruler",
-            "content": "<ul><li><strong>Design:</strong> Mehrlagig geflochtenes Armband, verbunden durch einen Unendlichkeitsknoten</li><li><strong>Stil:</strong> Silber, Schwarz oder 14K Weißgold plattiert</li><li><strong>Größe:</strong> Youth 7,5″ (schmales Handgelenk), Adult 8,3″ (passt den meisten Männern), Max 9″ (breiteres Handgelenk). Unsicher? Wählen Sie Adult.</li><li><strong>Geschenkbox:</strong> Standardbox oder Luxus-LED-Box</li></ul>",
+            "content": "<ul><li><strong>Design:</strong> Mehrlagig geflochtenes Armband, verbunden durch einen Unendlichkeitsknoten</li><li><strong>Stil:</strong> Silber, Schwarz oder 14K Weißgold</li><li><strong>Größe:</strong> Jugend 19 cm (schmales Handgelenk), Erwachsene 21 cm (passt den meisten Männern), Max 23 cm (breiteres Handgelenk). Unsicher? Wählen Sie Erwachsene.</li><li><strong>Geschenkbox:</strong> Standardbox oder Luxus-LED-Box</li></ul>",
             "page": ""
           }
         }
