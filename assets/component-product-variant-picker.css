@@ -473,6 +473,92 @@ variant-selects {
 }
 /* End YMQ image swatches */
 
+/* YMQ text buttons: match the text-only variant picker cards */
+.ymq-options-box .ymq-option-value-items:has(.ymq-option-button-input) {
+  display: block;
+}
+
+.ymq-options-box .ymq-option-value-info:has(.ymq-option-button-input) {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.2rem;
+  width: 100%;
+}
+
+.ymq-options-box .ymq-option-value-item:has(.ymq-option-button-input),
+.ymq-options-box .ymq-option-value-item:has(.ymq-option-button-input) .ymq-option-label {
+  width: 100%;
+  margin: 0;
+}
+
+.ymq-options-box .ymq-option-button-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: auto;
+  min-height: 4.8rem;
+  padding: 1.6rem 1.2rem;
+  border: 0.1rem solid #e5e5e5;
+  outline: none;
+  border-radius: var(--image-picker-radius, 0.8rem);
+  background-color: #fff;
+  box-shadow: none;
+  cursor: pointer;
+  text-align: center;
+  transition: border-color var(--duration-short) ease;
+}
+
+.ymq-options-box .ymq-option-button-text {
+  height: auto;
+  padding: 0;
+  font-size: var(--image-picker-font-size, 1.4rem);
+  font-weight: 400;
+  line-height: 1.3;
+  color: rgb(var(--color-foreground));
+  white-space: normal;
+}
+
+.ymq-options-box .ymq-option-button-input:not(:checked) + .ymq-option-button-content:hover {
+  border-color: #bfbfbf;
+}
+
+.ymq-options-box .ymq-option-button-input:checked + .ymq-option-button-content {
+  border-color: var(--image-picker-accent, #a8864f);
+  outline: none;
+  background-color: #fff;
+  color: rgb(var(--color-foreground));
+}
+
+.ymq-options-box .ymq-option-button-input:checked + .ymq-option-button-content .ymq-option-button-text {
+  font-weight: 600;
+  color: rgb(var(--color-foreground));
+}
+
+.ymq-options-box .ymq-option-button-input:focus-visible + .ymq-option-button-content {
+  box-shadow: 0 0 0 0.3rem rgb(var(--color-background)), 0 0 0 0.5rem var(--image-picker-accent, #a8864f);
+}
+
+.ymq-options-box .ymq-option-button-input:disabled + .ymq-option-button-content,
+.ymq-options-box .ymq-option-max-reached .ymq-option-button-input:not(:checked) + .ymq-option-button-content {
+  opacity: 0.5;
+}
+
+@media screen and (max-width: 749px) {
+  .ymq-options-box .ymq-option-value-info:has(.ymq-option-button-input) {
+    gap: 0.8rem;
+  }
+
+  .ymq-options-box .ymq-option-button-content {
+    padding: 0.8rem;
+  }
+
+  .ymq-options-box .ymq-option-button-text {
+    font-size: calc(var(--image-picker-font-size, 1.4rem) - 1px);
+  }
+}
+/* End YMQ text buttons */
+
 /* YMQ fields: numbered step badge continuing after the image picker steps */
 .product__info-container {
   counter-reset: image-picker-step;
