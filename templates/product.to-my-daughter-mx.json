@@ -202,17 +202,9 @@
             "looxOpenFloatingWidget": false,
             "emptyRatingWidget": false
           }
-        },
-        "quantity_selector_irwb8c": {
-          "type": "quantity_selector",
-          "settings": {
-            "layout": "beside_button",
-            "show_label": true
-          }
         }
       },
       "block_order": [
-        "quantity_selector_irwb8c",
         "title",
         "loox_reviews_loox_rating_QdzrJq",
         "price",

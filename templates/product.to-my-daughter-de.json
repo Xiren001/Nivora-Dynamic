@@ -89,6 +89,21 @@
           "type": "title",
           "settings": {}
         },
+        "loox_reviews_loox_rating_PmeaxW": {
+          "type": "shopify://apps/loox-reviews/blocks/loox-rating/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
+          "settings": {
+            "contentSize": 16,
+            "pattern": "4.9/5.0 ([count]+ zufriedener Kunden)",
+            "hideText": false,
+            "alignment": "",
+            "layout": "",
+            "textColor": "#000000",
+            "starColor": "#d4af37",
+            "showAllReviews": false,
+            "looxOpenFloatingWidget": false,
+            "emptyRatingWidget": false
+          }
+        },
         "price": {
           "type": "price",
           "settings": {}
@@ -128,21 +143,21 @@
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
-            "image_override_1_value": "Gold",
-            "image_override_2_value": "Silver",
-            "image_override_3_value": "Silber",
-            "image_override_4_value": "",
-            "image_override_5_value": "",
-            "image_override_6_value": "",
-            "image_override_7_value": "",
-            "image_override_8_value": "",
             "birthstone_style_enable": false,
             "birthstone_option_keywords": "",
             "birthstone_columns_desktop": 4,
             "birthstone_columns_mobile": 4,
+            "image_override_1_value": "Gold",
             "image_override_1_image": "shopify://shop_images/Gold_Infinity_Heart_Pave_Bracelet.png",
+            "image_override_2_value": "Silver",
             "image_override_2_image": "shopify://shop_images/Silver_Infinity_Heart_Bracelet.png",
-            "image_override_3_image": "shopify://shop_images/Silver_Infinity_Heart_Bracelet.png"
+            "image_override_3_value": "Silber",
+            "image_override_3_image": "shopify://shop_images/Silver_Infinity_Heart_Bracelet.png",
+            "image_override_4_value": "",
+            "image_override_5_value": "",
+            "image_override_6_value": "",
+            "image_override_7_value": "",
+            "image_override_8_value": ""
           }
         },
         "buy_buttons_KqEWkh": {
@@ -175,7 +190,7 @@
         "description_fkQwXV": {
           "type": "description",
           "settings": {
-            "custom_description": "<h2><em>SIE WIRD IMMER IHR KLEINES MÄDCHEN BLEIBEN… AUCH WENN SIE LÄNGST ERWACHSEN IST.</em></h2><p>Sie haben ihre ersten Schritte gesehen, ihr erstes Lachen gehört und am ersten Schultag ihre Hand gehalten.</p><p>Heute geht sie ihren eigenen Weg, doch das Band zwischen Ihnen verblasst nie.</p><h2><em>Zwei Herzen, für immer verbunden</em></h2><p>Dieses Armband ist eine stille Erinnerung, die sie jeden Tag tragen kann: Ganz gleich, wie weit Sie voneinander entfernt sind, Sie bleiben immer verbunden.</p><p>Jedes Mal, wenn sie auf ihr Handgelenk schaut, weiß sie, dass sie geliebt wird, dass jemand an sie glaubt und dass sie nie allein ist.</p><h2><em>Ein Geschenk, das sie jahrelang in Ehren hält</em></h2><p>Zum Geburtstag, zum Abschluss oder einfach so. Es ist Ihre Art zu sagen: „Ich bin stolz auf dich und werde immer für dich da sein.“</p><h2><em>Produktdetails:</em></h2><ul><li>Verstellbare Größe, passt an die meisten Handgelenke</li><li>Edelstahl 316L: langlebig, hypoallergen und anlaufbeständig</li><li>Erhältlich in Gold und Silber</li><li>Ein bedeutungsvolles Geschenk für Geburtstage, Abschlüsse und alle Momente dazwischen</li></ul>",
+            "custom_description": "<h2><em>SIE WIRD IMMER IHR KLEINES MÄDCHEN BLEIBEN… AUCH WENN SIE LÄNGST ERWACHSEN IST.</em></h2><p>Sie haben ihre ersten Schritte gesehen, ihr erstes Lachen gehört und am ersten Schultag ihre Hand gehalten.</p><p>Heute geht sie ihren eigenen Weg, doch das Band zwischen Ihnen verblasst nie.</p><h2><em>Zwei Herzen, für immer verbunden</em></h2><p>Dieses Armband ist eine stille Erinnerung, die sie jeden Tag tragen kann: Ganz gleich, wie weit Sie voneinander entfernt sind, Sie bleiben ewig verbunden .</p><p>Jedes Mal, wenn sie auf ihr Handgelenk schaut, weiß sie, dass sie geliebt wird, dass jemand an sie glaubt und dass sie nie allein ist.</p><h2><em>Ein Geschenk, das sie jahrelang in Ehren hält</em></h2><p>Zum Geburtstag, zum Abschluss oder einfach so. Es ist Ihre Art zu sagen: „Ich bin stolz auf dich und werde immer für dich da sein.“</p><h2>Produktbeschreibung<em>:</em></h2><ul><li>Verstellbare Größe, passt an die meisten Handgelenke</li><li>Edelstahl 316L: langlebig, hypoallergen und anlaufbeständig</li><li>Erhältlich in Gold und Silber</li><li>Ein bedeutungsvolles Geschenk für Geburtstage, Abschlüsse und alle Momente dazwischen</li></ul>",
             "media_1_video_url": "",
             "media_1_position": 5,
             "media_2_video_url": "",
@@ -184,32 +199,9 @@
             "media_3_position": 3,
             "media_autoplay": true
           }
-        },
-        "loox_reviews_loox_rating_PmeaxW": {
-          "type": "shopify://apps/loox-reviews/blocks/loox-rating/5c3b337f-fd14-4df5-b1d6-80ec13e6e28e",
-          "settings": {
-            "contentSize": 16,
-            "pattern": "4.9/5.0 ([count]+ zufriedener Kunden)",
-            "hideText": false,
-            "alignment": "",
-            "layout": "",
-            "textColor": "#000000",
-            "starColor": "#d4af37",
-            "showAllReviews": false,
-            "looxOpenFloatingWidget": false,
-            "emptyRatingWidget": false
-          }
-        },
-        "quantity_selector_irwb8c": {
-          "type": "quantity_selector",
-          "settings": {
-            "layout": "beside_button",
-            "show_label": true
-          }
         }
       },
       "block_order": [
-        "quantity_selector_irwb8c",
         "title",
         "loox_reviews_loox_rating_PmeaxW",
         "price",
