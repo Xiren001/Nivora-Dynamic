@@ -379,10 +379,12 @@
       "settings": {
         "source": "manual",
         "product_list": [
-          "evig-fodelsestenring",
-          "whisper-justerbar-bokstavsring",
+          "evig-knut-armband-1",
           "familjens-hjartas-halsband",
-          "evig-knut-armband-1"
+          "personligt-armband-till-min-man",
+          "namnarmband-evighetsband",
+          "evig-fodelsestenring",
+          "whisper-justerbar-bokstavsring"
         ],
         "collection": "",
         "fallback_collection": "",
