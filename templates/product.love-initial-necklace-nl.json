@@ -156,7 +156,7 @@
           "settings": {
             "heading": "Beschrijving",
             "icon": "none",
-            "content": "<p>Dit is niet zomaar een ketting die in je sieradendoos blijft liggen. Hij is gemaakt voor het echte leven – het soort sieraad waar je elke ochtend naar grijpt, omdat je je er helemaal jezelf in voelt. Gemaakt van hypoallergene materialen die de gevoelige huid niet irriteren, bestand tegen verkleuring zodat hij zijn glans behoudt, en sterk genoeg om al je dagelijkse momenten mee te maken. Of het nu een cadeau is van iemand die speciaal voor je is of een cadeautje voor jezelf: hij is gemaakt om gedragen, geliefd en nog jarenlang gekoesterd te worden.</p>",
+            "content": "<p>Dit is niet zomaar een ketting die in je sieradendoos blijft liggen. Hij is gemaakt voor elke dag: het soort sieraad waar je 's ochtends automatisch naar grijpt, omdat je je er helemaal jezelf in voelt. Hij is gemaakt van hypoallergene materialen die een gevoelige huid niet irriteren. Hij verkleurt niet, behoudt zijn glans en is sterk genoeg om al je dagelijkse momenten mee te maken. Of het nu een cadeau is van iemand die veel voor je betekent of een cadeautje voor jezelf: hij is gemaakt om te dragen en nog jarenlang te koesteren.</p>",
             "page": ""
           }
         },
@@ -165,14 +165,14 @@
           "settings": {
             "heading": "Verzending",
             "icon": "none",
-            "content": "<p>Onze levertijden bestaan over het algemeen uit twee delen:<br/><br/>Verwerkingstijd: Onze verwerkingstijd bestaat uit productie, orderverificatie, personalisatie van het product, kwaliteitscontrole en verpakking. Door het grote aantal bestellingen duurt dit momenteel 2-4 werkdagen.</p><p>Zodra je bestelling is verzonden, komt deze doorgaans binnen 6-12 werkdagen aan.<br/><br/>Je ontvangt een trackingnummer per e-mail zodra je bestelling is verzonden.</p>",
+            "content": "<p>Onze levertijd bestaat uit twee delen:<br/><br/>Verwerkingstijd: dit omvat productie, orderverificatie, personalisatie van het product, kwaliteitscontrole en verpakking. Door het grote aantal bestellingen duurt dit momenteel 2 tot 4 werkdagen.</p><p>Verzendtijd: zodra je bestelling is verzonden, komt deze doorgaans binnen 6 tot 12 werkdagen aan.<br/><br/>Je ontvangt een trackingnummer per e-mail zodra je bestelling is verzonden.</p>",
             "page": ""
           }
         },
         "collapsible_tab_zkpXUd": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Garantie",
+            "heading": "Retourneren",
             "icon": "none",
             "content": "<p>We hopen dat je blij bent met je nieuwe aankoop. Mocht er toch iets niet helemaal naar wens zijn, dan helpen we je graag. Wil je je bestelling ruilen voor iets anders of je geld terug, dan kun je deze eenvoudig binnen <strong>30 dagen</strong> na levering retourneren.</p><p>We hopen op je begrip dat gepersonaliseerde of op maat gemaakte artikelen niet geretourneerd kunnen worden, tenzij er sprake is van een fabricagefout. Is dat het geval, neem dan contact op met ons vriendelijke klantenserviceteam, dat je zo snel mogelijk verder helpt.</p>",
             "page": ""
@@ -304,7 +304,7 @@
         "text_a4wBJ8": {
           "type": "text",
           "settings": {
-            "text": "<p>Sieraden horen iets te betekenen. Met het hartje en de gepersonaliseerde initiaal houdt deze ketting iemand bijzonders dicht bij je – of het nu gaat om iemand van wie je houdt of om een herinnering aan jezelf.</p><p>Eenvoudig, betekenisvol en gemaakt om elke dag te dragen. Hij is gemaakt van duurzame, huidvriendelijke materialen die niet verkleuren en je huid niet irriteren. Een tijdloos sieraad om te dragen, cadeau te geven en jarenlang te koesteren.</p>",
+            "text": "<p>Sieraden horen iets te betekenen. Met het hartje en een initiaal naar keuze draag je iemand bijzonders altijd dicht bij je, of het nu gaat om een geliefde of om een herinnering aan jezelf.</p><p>Een tijdloos sieraad om elke dag te dragen, cadeau te geven en jarenlang te koesteren.</p>",
             "text_style": "body"
           }
         }

@@ -143,24 +143,31 @@
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
+            "birthstone_style_enable": false,
+            "birthstone_option_keywords": "",
+            "birthstone_columns_desktop": 4,
+            "birthstone_columns_mobile": 4,
             "image_override_1_value": "Black",
             "image_override_1_image": "shopify://shop_images/Noah_Riley_Infinity_Bracelet.png",
             "image_override_2_value": "Silver",
             "image_override_2_image": "shopify://shop_images/Engraved_Silver_Infinity_Bracelet.png",
             "image_override_3_value": "Zwart",
+            "image_override_3_image": "shopify://shop_images/Noah_Riley_Infinity_Bracelet.png",
             "image_override_4_value": "Zilver",
+            "image_override_4_image": "shopify://shop_images/Engraved_Silver_Infinity_Bracelet.png",
             "image_override_5_value": "",
             "image_override_6_value": "",
             "image_override_7_value": "",
-            "image_override_8_value": "",
-            "image_override_3_image": "shopify://shop_images/Noah_Riley_Infinity_Bracelet.png",
-            "image_override_4_image": "shopify://shop_images/Engraved_Silver_Infinity_Bracelet.png"
+            "image_override_8_value": ""
           }
         },
         "quantity_selector": {
           "type": "quantity_selector",
           "disabled": true,
-          "settings": {}
+          "settings": {
+            "layout": "compact",
+            "show_label": true
+          }
         },
         "buy_buttons_KqEWkh": {
           "type": "buy_buttons",
@@ -176,7 +183,7 @@
           "settings": {
             "heading": "Verzending",
             "icon": "truck",
-            "content": "<p>Onze levertijd bestaat uit twee delen:</p><p>Verwerkingstijd: Onze verwerkingstijd bestaat uit productie, orderverificatie, productpersonalisatie, kwaliteitscontrole en verpakking. Vanwege het grote aantal bestellingen neemt dit momenteel 2-4 werkdagen in beslag.</p><p>Zodra je bestelling is verzonden, komt deze doorgaans binnen 6-12 werkdagen aan.</p><p>jij ontvangt een trackingnummer via e-mail zodra je bestelling is verzonden.</p>",
+            "content": "<p>Onze levertijd bestaat uit twee delen:</p><p>Verwerkingstijd: Onze verwerkingstijd bestaat uit productie, orderverificatie, productpersonalisatie, kwaliteitscontrole en verpakking. Vanwege het grote aantal bestellingen neemt dit momenteel 2 tot 4 werkdagen in beslag.</p><p>Verzendtijd: zodra je bestelling is verzonden, komt deze doorgaans binnen 6 tot 12 werkdagen aan.</p><p>Je ontvangt een trackingnummer per e-mail zodra je bestelling is verzonden.</p>",
             "page": ""
           }
         },
@@ -185,14 +192,14 @@
           "settings": {
             "heading": "Garantie",
             "icon": "box",
-            "content": "<p>We hopen dat je blij bent met je nieuwe armband, maar als iets niet helemaal naar wens is, zijn we er om je te helpen. Als je je bestelling wilt ruilen voor iets anders of een terugbetaling wilt ontvangen, kun je deze eenvoudig binnen 30 dagen na levering retourneren.</p><p>We hopen op je begrip dat gepersonaliseerde sieraden niet geretourneerd kunnen worden, tenzij er sprake is van een fabricagefout. Als dit het geval is, neem dan contact op met onze vriendelijke klantenservice die je zo snel mogelijk zal helpen.</p>",
+            "content": "<p>We hopen dat je blij bent met je nieuwe armband, maar als iets niet helemaal naar wens is, helpen we je graag. Als je je bestelling wilt ruilen voor iets anders of je geld terug wilt, kun je deze eenvoudig binnen 30 dagen na levering retourneren.</p><p>We hopen op je begrip dat gepersonaliseerde sieraden niet geretourneerd kunnen worden, tenzij er sprake is van een fabricagefout. Als dit het geval is, neem dan contact op met onze vriendelijke klantenservice, die je zo snel mogelijk verder helpt.</p>",
             "page": ""
           }
         },
         "description_cFwAee": {
           "type": "description",
           "settings": {
-            "custom_description": "<h2><em><strong><br/>Jouw Liefde, Om Zijn Pols</strong></em></h2><p>Een handgemaakte infinity-armband, gegraveerd met jullie beide namen, zodat hij jouw liefde overal met zich meedraagt.<br/><br/>Elke blik op zijn pols is een stille herinnering dat wat jullie delen geen einde kent.</p><h2><em>Twee Namen, Eén Eindeloze Lus</em></h2><p>Jullie namen staan zij aan zij op het oneindigheidsteken, verbonden in een belofte die nooit ophoudt.<br/><br/>Het is niet zomaar iets wat hij draagt; het is jullie verhaal, gemaakt om bij hem te blijven.</p><h2><em>Laat Hem Zien Hoeveel Hij Voor Je Betekent</em></h2><p>Voor de partner die er altijd is, je steunt en het leven mooier maakt: dit is jouw manier om te zeggen: „Ik zie je, en ik ben dankbaar dat je er bent.”</p><h2><em>Een Herinnering Dat Je Altijd Achter Hem Staat</em></h2><p>Op de zware dagen en op de mooie vertelt de armband hem dat je er voor hem bent: standvastig, trouw, en je laat hem nooit los.</p><h2><em>Productdetails:</em></h2><ul><li>Handgemaakte leren armband</li><li>Bestand tegen de tijd, zonder roest of verkleuring</li><li>Elke doos is een complete emotionele beleving met: armband, geschenkdoos en boodschapkaartje</li><li>Met de hand gemaakt door vakkundige ambachtslieden, met aandacht voor kwaliteit en detail</li></ul>",
+            "custom_description": "<h2><em><strong><br/>Jouw liefde om zijn pols</strong></em></h2><p>Een handgemaakte infinity-armband, gegraveerd met allebei jullie namen, zodat hij jouw liefde overal met zich meedraagt.<br/><br/>Elke blik op zijn pols is een stille herinnering dat wat jullie delen geen einde kent.</p><h2><em>Twee namen, één eindeloze lus</em></h2><p>Jullie namen staan zij aan zij op het oneindigheidsteken, verbonden in een belofte die nooit ophoudt.<br/><br/>Het is niet zomaar iets wat hij draagt; het is jullie verhaal, gemaakt om bij hem te blijven.</p><h2><em>Laat hem zien hoeveel hij voor je betekent</em></h2><p>Voor de partner die er altijd voor je is, je steunt en je leven mooier maakt. Zo zeg je: „Ik ben zo dankbaar dat je er bent.”</p><h2><em>Een teken dat je altijd achter hem staat</em></h2><p>Op zware en op mooie dagen laat de armband hem weten dat je er voor hem bent: standvastig, trouw en altijd aan zijn zijde.</p><h2><em>Productdetails:</em></h2><ul><li>Handgemaakte leren armband</li><li>Gaat lang mee, roest niet en verkleurt niet</li><li>Elke bestelling bevat een armband, een cadeaudoosje en een kaartje met een persoonlijke boodschap</li><li>Met de hand gemaakt door vakkundige ambachtslieden, met aandacht voor kwaliteit en detail</li></ul>",
             "media_1_video": "shopify://files/videos/ec021739c2a748bc81f2070b6b52cb50.mp4",
             "media_1_video_url": "",
             "media_1_position": 1,
@@ -279,9 +286,9 @@
         "ai_gen_block_3ae7b4f_Ckyg4B": {
           "type": "ai_gen_block_3ae7b4f",
           "settings": {
-            "image": "shopify://shop_images/To_My_Husband_Gift_Box.png",
-            "mobile_image": "shopify://shop_images/To_My_Husband_Gift_Box.png",
-            "eyebrow": "Eén Eindeloze Lus",
+            "image": "shopify://shop_images/NL_2.png",
+            "mobile_image": "shopify://shop_images/NL_2.png",
+            "eyebrow": "Eén eindeloze lus",
             "heading": "Jullie namen, verbonden in een eeuwige belofte",
             "body": "<p>Jullie namen, prachtig gegraveerd op deze armband, zijn een symbool van jullie onbreekbare band en de belofte van voor altijd.</p><p>Deze handgemaakte armband is meer dan een accessoire; het is een tastbaar teken van jullie liefde.</p>",
             "button_label": "Ontdek de collectie",
