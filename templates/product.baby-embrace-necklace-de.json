@@ -144,14 +144,21 @@
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
             "image_override_1_value": "18K Gold- & Silber-Finish",
-            "image_override_1_image": "shopify://shop_images/imgi_95_3_2_1080x_d571a039-82be-4d9f-ac8c-562814fbe3bf.jpg",
+            "image_override_1_image": "shopify://shop_images/imgi_103_14K_Gold_Silver_1080x_e10abcfc-e94d-492d-bb88-193d25941b1e.jpg",
             "image_override_2_value": "18 Karat Gold-Finish",
             "image_override_3_value": "Massives 14K Gold & massives Weißgold",
             "image_override_4_value": "massives Gold (14 Karat)",
             "image_override_5_value": "",
             "image_override_6_value": "",
             "image_override_7_value": "",
-            "image_override_8_value": ""
+            "image_override_8_value": "",
+            "image_override_2_image": "shopify://shop_images/imgi_107_14K_Gold_Gold_1080x_2636dc7c-2f15-45be-88fb-57e49ed72fb8.jpg",
+            "image_override_3_image": "shopify://shop_images/imgi_182_1_6_1024x1024_fd01a31e-4476-4b4d-9fe3-ca029bc61b32.jpg",
+            "image_override_4_image": "shopify://shop_images/imgi_99_Gold_Gold_1080x_bc8f0e36-ff52-407e-b2a2-a790714e6eb5.jpg",
+            "birthstone_style_enable": false,
+            "birthstone_option_keywords": "",
+            "birthstone_columns_desktop": 4,
+            "birthstone_columns_mobile": 4
           }
         },
         "buy_buttons_KqEWkh": {
@@ -367,7 +374,9 @@
             "background_color": "#ffffff",
             "text_color": "#333333",
             "show_top_divider": true,
-            "show_bottom_divider": true
+            "show_bottom_divider": true,
+            "image": "shopify://shop_images/imgi_71_5_1080x_f15b6bd9-4dc5-4a2f-b092-4d99679395f5.jpg",
+            "mobile_image": "shopify://shop_images/imgi_71_5_1080x_f15b6bd9-4dc5-4a2f-b092-4d99679395f5.jpg"
           },
           "blocks": {}
         }
