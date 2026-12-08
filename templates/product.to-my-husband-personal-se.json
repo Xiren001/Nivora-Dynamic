@@ -143,23 +143,30 @@
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
+            "birthstone_style_enable": false,
+            "birthstone_option_keywords": "",
+            "birthstone_columns_desktop": 4,
+            "birthstone_columns_mobile": 4,
             "image_override_1_value": "Black",
             "image_override_1_image": "shopify://shop_images/Noah_Riley_Infinity_Bracelet.png",
             "image_override_2_value": "Silver",
             "image_override_2_image": "shopify://shop_images/Engraved_Silver_Infinity_Bracelet.png",
             "image_override_3_value": "Svart",
+            "image_override_3_image": "shopify://shop_images/Noah_Riley_Infinity_Bracelet.png",
             "image_override_4_value": "",
             "image_override_5_value": "",
             "image_override_6_value": "",
             "image_override_7_value": "",
-            "image_override_8_value": "",
-            "image_override_3_image": "shopify://shop_images/Noah_Riley_Infinity_Bracelet.png"
+            "image_override_8_value": ""
           }
         },
         "quantity_selector": {
           "type": "quantity_selector",
           "disabled": true,
-          "settings": {}
+          "settings": {
+            "layout": "compact",
+            "show_label": true
+          }
         },
         "buy_buttons_KqEWkh": {
           "type": "buy_buttons",
@@ -191,7 +198,7 @@
         "description_cFwAee": {
           "type": "description",
           "settings": {
-            "custom_description": "<h2><em><strong><br/>Din kärlek, runt hans handled</strong></em></h2><p>Ett handgjort Infinity-armband graverat med båda era namn, så att han bär din kärlek med sig vart han än går.<br/><br/>Varje blick på handleden blir en tyst påminnelse om att det ni delar aldrig tar slut.</p><h2><em>Två namn, en oändlig slinga</em></h2><p>Era namn sitter sida vid sida på oändlighetssymbolen, förenade i ett löfte som aldrig tar slut.<br/><br/>Det är inte bara något han bär; det är er historia, skapad för att stanna hos honom.</p><h2><em>Visa honom hur mycket han betyder för dig</em></h2><p>För partnern som alltid finns där, som håller dig uppe och gör livet bättre – det här är ditt sätt att säga ”Jag ser dig, och jag är tacksam för dig.”</p><h2><em>En påminnelse om att du alltid står på hans sida</em></h2><p>Under de tunga dagarna och de fina påminner det honom om att du finns där med honom – stadig, lojal och utan att någonsin släppa taget.</p><h2><em>Produktdetaljer:</em></h2><ul><li>Handgjort armband i läder</li><li>Står emot tidens tand, fritt från rost och missfärgning.</li><li>Varje ask rymmer en hel känslomässig resa med: armband, presentask och meddelandekort</li><li>Handgjort av skickliga hantverkare med fokus på kvalitet och detaljer</li></ul>",
+            "custom_description": "<h2><em><strong><br/>Din kärlek, runt hans handled</strong></em></h2><p>Ett handgjort Infinity-armband graverat med båda era namn, så att han bär din kärlek med sig var han än går.<br/><br/>Varje blick på handleden blir en tyst påminnelse om att det ni delar aldrig tar slut.</p><h2><em>Två namn, en oändlig slinga</em></h2><p>Era namn sitter sida vid sida på oändlighetssymbolen, förenade i ett löfte som aldrig tar slut.<br/><br/>Det är inte bara något han bär; det är er historia, skapad för att stanna hos honom.</p><h2><em>Visa honom hur mycket han betyder för dig</em></h2><p>För partnern som alltid finns där, som håller dig uppe och gör livet bättre – det här är ditt sätt att säga ”Jag ser dig, och jag är tacksam för dig.”</p><h2><em>En påminnelse om att du alltid står på hans sida</em></h2><p>Under de tunga dagarna och de fina påminner det honom om att du finns där med honom – stadig, lojal och utan att någonsin släppa taget.</p><h2><em>Produktdetaljer:</em></h2><ul><li>Handgjort armband i läder</li><li>Står emot tidens tand, fritt från rost och missfärgning.</li><li>Varje ask rymmer en hel känslomässig resa med: armband, presentask och meddelandekort</li><li>Handgjort av skickliga hantverkare med fokus på kvalitet och detaljer</li></ul>",
             "media_1_video": "shopify://files/videos/ec021739c2a748bc81f2070b6b52cb50.mp4",
             "media_1_video_url": "",
             "media_1_position": 1,
@@ -278,8 +285,8 @@
         "ai_gen_block_3ae7b4f_Ckyg4B": {
           "type": "ai_gen_block_3ae7b4f",
           "settings": {
-            "image": "",
-            "mobile_image": "",
+            "image": "shopify://shop_images/Swedish_infinity_bracelet_gift_box-3.png",
+            "mobile_image": "shopify://shop_images/Swedish_infinity_bracelet_gift_box-3.png",
             "eyebrow": "En oändlig slinga",
             "heading": "Era namn, förenade i ett löfte för evigt",
             "body": "<p>Era namn, vackert graverade på Infinity-armbandet, är en symbol för ert obrytbara band och ett evighetslöfte.</p><p>Detta handgjorda armband är mer än bara en accessoar – det är ett påtagligt uttryck för er djupa, orubbliga kärlek.</p>",
