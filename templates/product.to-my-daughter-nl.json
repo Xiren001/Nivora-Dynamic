@@ -120,11 +120,11 @@
             "badge_1_icon": "leaf",
             "badge_1_label": "Huidvriendelijk",
             "badge_2_icon": "heart",
-            "badge_2_label": "Cadeau met Gevoel",
+            "badge_2_label": "Cadeau met gevoel",
             "badge_3_icon": "guarantee",
             "badge_3_label": "Geld-terug-garantie",
             "badge_4_icon": "diamond",
-            "badge_4_label": "Handgemaakt Ontwerp",
+            "badge_4_label": "Handgemaakt ontwerp",
             "label_font_size": 12
           }
         },
@@ -175,7 +175,7 @@
           "settings": {
             "heading": "Verzending",
             "icon": "truck",
-            "content": "<p>Onze levertijd bestaat uit twee delen:</p><p>Verwerkingstijd: Onze verwerkingstijd bestaat uit de productie, orderverificatie, personalisatie van het product, kwaliteitscontrole en de verpakking. Vanwege het grote aantal bestellingen duurt dit momenteel 2 tot 4 werkdagen.</p><p>Verzendtijd: Zodra je bestelling is verzonden, komt deze doorgaans binnen 6 tot 12 werkdagen aan.</p><p>Je ontvangt een trackingnummer via e-mail zodra je bestelling is verzonden.</p>",
+            "content": "<p>Onze levertijd bestaat uit twee delen:</p><p>Verwerkingstijd: Onze verwerkingstijd bestaat uit de productie, orderverificatie, kwaliteitscontrole en de verpakking. Vanwege het grote aantal bestellingen duurt dit momenteel 2 tot 4 werkdagen.</p><p>Verzendtijd: Zodra je bestelling is verzonden, komt deze doorgaans binnen 6 tot 12 werkdagen aan.</p><p>Je ontvangt een trackingnummer via e-mail zodra je bestelling is verzonden.</p>",
             "page": ""
           }
         },
@@ -184,14 +184,14 @@
           "settings": {
             "heading": "Retourneren",
             "icon": "box",
-            "content": "<p>We hopen dat je blij bent met je nieuwe armband. Mocht er toch iets niet helemaal naar wens zijn, dan staan we voor je klaar. Als je jouw bestelling wilt ruilen voor iets anders of een terugbetaling wilt ontvangen, kun je het product eenvoudig <strong>binnen 30 dagen</strong> na levering retourneren.</p><p>We hopen op je begrip dat gepersonaliseerde sieraden niet geretourneerd kunnen worden, tenzij er sprake is van een productiefout. Is dit het geval? Neem dan contact op met onze vriendelijke klantenservice. Zij helpen je zo snel mogelijk verder.</p>",
+            "content": "<p>We hopen dat je blij bent met je nieuwe armband. Mocht er toch iets niet helemaal naar wens zijn, dan staan we voor je klaar. Als je jouw bestelling wilt ruilen voor iets anders of een terugbetaling wilt ontvangen, kun je het product eenvoudig <strong>binnen 30 dagen</strong> na levering retourneren.</p><p>We hopen op je begrip dat gepersonaliseerde sieraden niet geretourneerd kunnen worden, tenzij er sprake is van een fabricagefout. Is dit het geval? Neem dan contact op met onze vriendelijke klantenservice. Zij helpen je zo snel mogelijk verder.</p>",
             "page": ""
           }
         },
         "description_fkQwXV": {
           "type": "description",
           "settings": {
-            "custom_description": "<h2><em>ZE BLIJFT ALTIJD JOUW KLEINE MEISJE… OOK ALS ZE AL LANG VOLWASSEN IS.</em></h2><p>Je zag haar eerste stapjes, hoorde haar eerste lach en hield haar hand vast op haar eerste schooldag.</p><p>Nu vindt ze haar eigen weg in de wereld, maar de band tussen jullie vervaagt nooit.</p><h2><em>Twee harten, voor altijd verbonden</em></h2><p>Deze armband is een stille herinnering die ze elke dag kan dragen: hoe ver jullie ook van elkaar zijn, jullie blijven altijd verbonden.</p><p>Elke keer dat ze naar haar pols kijkt, weet ze dat ze geliefd is, dat er in haar geloofd wordt en dat ze nooit alleen is.</p><h2><em>Een cadeau dat ze jarenlang koestert</em></h2><p>Voor haar verjaardag, haar diploma-uitreiking of zomaar. Het is jouw manier om te zeggen: “Ik ben trots op je en ik zal er altijd voor je zijn.”</p><h2><em>Productdetails:</em></h2><ul><li>Verstelbare maat, past om de meeste polsen</li><li>Roestvrij staal 316L: duurzaam, hypoallergeen en verkleurt niet</li><li>Verkrijgbaar in goud en zilver</li><li>Een betekenisvol cadeau voor verjaardagen, diploma-uitreikingen en alle momenten daartussen</li></ul>",
+            "custom_description": "<h2><em>ZE BLIJFT ALTIJD JOUW KLEINE MEISJE… OOK ALS ZE AL LANG VOLWASSEN IS.</em></h2><p>Je zag haar eerste stapjes, hoorde haar eerste lach en hield haar hand vast op haar eerste schooldag.</p><p>Nu vindt ze haar eigen weg in de wereld, maar de band tussen jullie verwatert nooit.</p><h2><em>Twee harten, voor altijd verbonden</em></h2><p>Deze armband is een stille herinnering die ze elke dag kan dragen: hoe ver jullie ook van elkaar vandaan zijn, jullie blijven altijd verbonden.</p><p>Elke keer dat ze naar haar pols kijkt, weet ze dat ze geliefd is, dat je in haar gelooft en dat ze nooit alleen is.</p><h2><em>Een cadeau dat ze jarenlang koestert</em></h2><p>Voor haar verjaardag, haar diploma-uitreiking of zomaar. Het is jouw manier om te zeggen: “Ik ben trots op je en ik zal er altijd voor je zijn.”</p><h2><em>Productdetails:</em></h2><ul><li>Verstelbare maat, past om de meeste polsen</li><li>Roestvrij staal 316L: duurzaam, hypoallergeen en verkleurt niet</li><li>Verkrijgbaar in goud en zilver</li><li>Een betekenisvol cadeau voor verjaardagen, diploma-uitreikingen en alle momenten daartussen</li></ul>",
             "media_1_video_url": "",
             "media_1_position": 5,
             "media_2_video_url": "",
@@ -352,7 +352,7 @@
           "settings": {
             "image": "shopify://shop_images/imgi_232_openart-image_1793891699435_2a4f4563_1793891700370_929bb518_1_enhanced.jpg",
             "mobile_image": "shopify://shop_images/S0d1e0ac396ff45fe83c86e9ead6bf09ar_jpg_960x960q75_jpg.webp",
-            "eyebrow": "Gemaakt om dichtbij te dragen",
+            "eyebrow": "Gemaakt om altijd bij je te dragen",
             "heading": "Geen gewoon cadeau",
             "body": "<p>Dit bijzondere sieraad is meer dan zomaar een cadeau. Het is een betekenisvol symbool van jouw liefde, gemaakt om elke dag vreugde te brengen en nog jarenlang gekoesterd te worden.</p>",
             "button_label": "Ontdek de collectie",
