@@ -160,7 +160,11 @@
     }
     addToCart() {
       if (!this.currentVariant || !this.currentVariant.available) return;
-      const form = document.querySelector('form[action*="/cart/add"]');
+      // The main add-to-cart form, not the installment form in the price block, so that
+      // personalisation fields (e.g. the Morse code name) are validated and sent with the order.
+      const form =
+        document.querySelector('form[data-type="add-to-cart-form"]') ||
+        document.querySelector('form[action*="/cart/add"]');
       if (!form) return;
       const idInput = form.querySelector('[name="id"]');
       if (idInput) idInput.value = this.currentVariant.id;
