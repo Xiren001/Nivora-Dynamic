@@ -32,7 +32,9 @@ if (!customElements.get('morse-input')) {
         this.field.addEventListener('input', this.onInput);
         this.field.addEventListener('blur', () => this.touched && this.validate());
         document.addEventListener('submit', this.onSubmit, true);
-        document.addEventListener('click', this.onCheckoutClick, true);
+        // Window capture runs before cart apps (e.g. UpCart) that take over the add-to-cart click
+        // and add the item with their own request, without ever submitting the form.
+        window.addEventListener('click', this.onCheckoutClick, true);
         document.addEventListener('change', this.onOptionChange);
         if (typeof subscribe === 'function' && typeof PUB_SUB_EVENTS !== 'undefined') {
           this.variantChangeUnsubscriber = subscribe(PUB_SUB_EVENTS.variantChange, this.onOptionChange);
@@ -44,7 +46,7 @@ if (!customElements.get('morse-input')) {
 
       disconnectedCallback() {
         document.removeEventListener('submit', this.onSubmit, true);
-        document.removeEventListener('click', this.onCheckoutClick, true);
+        window.removeEventListener('click', this.onCheckoutClick, true);
         document.removeEventListener('change', this.onOptionChange);
         if (this.variantChangeUnsubscriber) this.variantChangeUnsubscriber();
       }
@@ -227,9 +229,12 @@ if (!customElements.get('morse-input')) {
         this.blockEvent(event);
       }
 
+      // Add-to-cart button of this form, or the dynamic checkout (Buy it now) button inside it.
       onCheckoutClick(event) {
-        const button = event.target.closest?.('.shopify-payment-button');
-        if (!button || button.closest('form') !== this.form) return;
+        const button = event.target.closest?.('button[type="submit"], input[type="submit"], .shopify-payment-button');
+        if (!button) return;
+        const buttonForm = button.form || button.closest('form');
+        if (buttonForm !== this.form) return;
         this.touched = true;
         if (this.validate()) return;
         this.blockEvent(event);
@@ -238,7 +243,7 @@ if (!customElements.get('morse-input')) {
       blockEvent(event) {
         const firstInvalid = !event.defaultPrevented;
         event.preventDefault();
-        event.stopPropagation();
+        event.stopImmediatePropagation();
         if (firstInvalid) {
           this.field.focus({ preventScroll: true });
           this.scrollIntoView({ behavior: 'smooth', block: 'center' });
