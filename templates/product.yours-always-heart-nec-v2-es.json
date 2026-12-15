@@ -189,9 +189,9 @@
         "collapsible_tab_matsz1": {
           "type": "collapsible_tab",
           "settings": {
-            "heading": "Materiales y Tamaño",
+            "heading": "Materiales y tamaño",
             "icon": "ruler",
-            "content": "<ul><li><strong>Material:</strong> Acero inoxidable</li><li><strong>Personalización:</strong> Dos nombres grabados, las piedras de nacimiento de ambos</li><li><strong>Acabado:</strong> No se decolora y 100 % impermeable (dúchate, nada y haz ejercicio sin preocuparte)</li><li><strong>Incluye:</strong> Caja de regalo con luz LED</li></ul>",
+            "content": "<ul><li><strong>Material:</strong> acero inoxidable</li><li><strong>Personalización:</strong> dos nombres grabados, las piedras de nacimiento de ambos</li><li><strong>Acabado:</strong> no se decolora y 100 % impermeable (dúchate, nada y haz ejercicio sin preocuparte)</li><li><strong>Incluye:</strong> Caja de regalo con luz LED</li></ul>",
             "page": ""
           }
         },

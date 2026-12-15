@@ -191,7 +191,7 @@
           "settings": {
             "heading": "Materiaal & Maat",
             "icon": "ruler",
-            "content": "<ul><li><strong>Materiaal:</strong> Roestvrij staal</li><li><strong>Personalisatie:</strong> Twee gegraveerde namen, zijn en haar geboortestenen</li><li><strong>Afwerking:</strong> Verkleurt niet en is 100% watervast (douchen, zwemmen en sporten zonder zorgen)</li><li><strong>Inclusief:</strong> Cadeaudoos met LED-verlichting</li></ul>",
+            "content": "<ul><li><strong>Materiaal:</strong> Roestvrij staal</li><li><strong>Personalisatie:</strong> Twee gegraveerde namen, zijn en haar geboortesteen</li><li><strong>Afwerking:</strong> Verkleurt niet en is 100% watervast (douchen, zwemmen en sporten zonder zorgen)</li><li><strong>Inclusief:</strong> Cadeaudoos met LED-verlichting</li></ul>",
             "page": ""
           }
         },
@@ -200,7 +200,7 @@
           "settings": {
             "heading": "Verzending",
             "icon": "truck",
-            "content": "<p>Onze levertijd bestaat uit twee delen:</p><p>Verwerkingstijd: Onze verwerkingstijd bestaat uit productie, orderverificatie, productpersonalisatie, kwaliteitscontrole en verpakking. Vanwege het grote aantal bestellingen, bedraagt dit momenteel 2-4 werkdagen.</p><p>Zodra je bestelling is verzonden, arriveert deze meestal binnen 6-12 werkdagen.</p><p>Je ontvangt een trackingnummer via e-mail zodra je bestelling is verzonden.</p>",
+            "content": "<p>Onze levertijd bestaat uit twee delen:</p><p>Verwerkingstijd: Onze verwerkingstijd bestaat uit productie, orderverificatie, productpersonalisatie, kwaliteitscontrole en verpakking. Vanwege het grote aantal bestellingen bedraagt dit momenteel 2 tot 4 werkdagen.</p><p>Zodra je bestelling is verzonden, arriveert deze meestal binnen 6 tot 12 werkdagen.</p><p>Je ontvangt een trackingnummer via e-mail zodra je bestelling is verzonden.</p>",
             "page": ""
           }
         },
@@ -209,14 +209,14 @@
           "settings": {
             "heading": "Garantie",
             "icon": "box",
-            "content": "<p>We hopen dat je blij bent met je nieuwe ketting. Als iets echter niet naar wens is, staan we voor je klaar om te helpen. Als je je bestelling voor iets anders wilt ruilen of een terugbetaling wilt ontvangen, kun je deze eenvoudig binnen 30 dagen na levering retourneren.</p><p>We hopen dat je begrijpt dat gepersonaliseerde sieraden niet geretourneerd kunnen worden, tenzij er een fabricagefout is. Als dit het geval is, neem dan contact op met ons vriendelijke klantenserviceteam, dat je zo snel mogelijk zal helpen</p>",
+            "content": "<p>We hopen dat je blij bent met je nieuwe ketting. Als iets echter niet naar wens is, staan we voor je klaar om te helpen. Als je je bestelling voor iets anders wilt ruilen of een terugbetaling wilt ontvangen, kun je deze eenvoudig binnen 30 dagen na levering retourneren.</p><p>We hopen dat je begrijpt dat gepersonaliseerde sieraden niet geretourneerd kunnen worden, tenzij er een fabricagefout is. Als dit het geval is, neem dan contact op met ons vriendelijke klantenserviceteam. Zij helpen je zo snel mogelijk.</p>",
             "page": ""
           }
         },
         "description_fkQwXV": {
           "type": "description",
           "settings": {
-            "custom_description": "<h2><em>ZE HEEFT NOG STEEDS JE HART… OOK OP DE DAGEN DAT JE VERGEET HET TE ZEGGEN.</em></h2><p>Elke relatie heeft zijn stormen. De lange dagen, de stille nachten, de onuitgesproken afstand die langzaam groeit.</p><p>Misschien heb je niet altijd de juiste woorden.</p><p>Misschien heb je altijd al willen laten zien hoeveel ze voor je betekent, maar het leven komt telkens in de weg.</p><p>Deze ketting is voor dat moment.</p><p>Een manier om de stilte te overbruggen en haar eraan te herinneren dat, ongeacht wat jullie hebben doorgemaakt, je liefde er nog steeds is.</p><p>Twee in elkaar verstrengelde harten, gegraveerd met jullie beide namen en bezet met zijn en haar geboortestenen. Wanneer ze hem draagt, weet ze dat de vonk nooit is verdwenen.</p>",
+            "custom_description": "<h2><em>ZE HEEFT NOG STEEDS JE HART… OOK OP DE DAGEN DAT JE HET VERGEET TE ZEGGEN.</em></h2><p>Elke relatie heeft zijn stormen. De lange dagen, de stille nachten, de onuitgesproken afstand die langzaam groeit.</p><p>Misschien heb je niet altijd de juiste woorden.</p><p>Misschien heb je altijd al willen laten zien hoeveel ze voor je betekent, maar het leven zit telkens in de weg.</p><p>Deze ketting is voor dat moment.</p><p>Een manier om de stilte te overbruggen en haar eraan te herinneren dat je liefde er nog steeds is, wat jullie ook hebben doorgemaakt.</p><p>Twee in elkaar verstrengelde harten, gegraveerd met jullie namen en bezet met zijn en haar geboortesteen. Wanneer ze hem draagt, weet ze dat de vonk nooit is verdwenen.</p>",
             "media_1_video": "shopify://files/videos/498bab56c83c4dea951a0a7367b1aad2.mp4",
             "media_1_video_url": "",
             "media_1_position": 10,
@@ -381,7 +381,7 @@
             "mobile_image": "shopify://shop_images/imgi_241_HER-N138_Image5.jpg",
             "eyebrow": "Twee harten, één verhaal",
             "heading": "Jullie namen, voor altijd verstrengeld",
-            "body": "<p>Stel je haar glimlach voor wanneer ze de oplichtende LED-doos opent en jullie beide namen en geboortestenen in één hart ziet. Het is meer dan een cadeau, het is een belofte die ze elke dag kan dragen.</p>",
+            "body": "<p>Stel je haar glimlach voor wanneer ze de oplichtende LED-doos opent en jullie namen en geboortestenen in één hart ziet. Het is meer dan een cadeau. Het is een belofte die ze elke dag kan dragen.</p>",
             "button_label": "Ontdek de collectie",
             "button_link": "",
             "desktop_width_percent": 100,
