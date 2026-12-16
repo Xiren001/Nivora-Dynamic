@@ -137,18 +137,22 @@
             "image_style_accent_color": "#a8864f",
             "image_style_border_radius": 8,
             "image_style_columns": "2",
-            "image_style_columns_step_1": "default",
-            "image_style_columns_step_2": "default",
+            "image_style_columns_step_1": "3",
+            "image_style_columns_step_2": "4",
             "image_style_columns_step_3": "default",
             "image_style_font_size": 14,
             "image_style_show_price_difference": true,
             "image_style_text_only_fallback": true,
+            "birthstone_style_enable": false,
+            "birthstone_option_keywords": "",
+            "birthstone_columns_desktop": 4,
+            "birthstone_columns_mobile": 4,
             "image_override_1_value": "Gold",
-            "image_override_1_image": "shopify://shop_images/1_40b7c349-ae6a-4a8e-9426-3f8ca4c17eb0.png",
+            "image_override_1_image": "shopify://shop_images/image_817fa9c8b05c8c31ffcf3046514514be.webp",
             "image_override_2_value": "Silver",
-            "image_override_2_image": "shopify://shop_images/8_3aeabc84-9b7c-4cce-b80e-cbdf7aa5f88d.png",
+            "image_override_2_image": "shopify://shop_images/image_2d106ecfc54a432840d32ec275696ddd.webp",
             "image_override_3_value": "Rosegold",
-            "image_override_3_image": "shopify://shop_images/1_40b7c349-ae6a-4a8e-9426-3f8ca4c17eb0.png",
+            "image_override_3_image": "shopify://shop_images/image_87855b8a95660bba5fda21b61354bb90.avif",
             "image_override_4_value": "",
             "image_override_5_value": "",
             "image_override_6_value": "",
@@ -163,6 +167,15 @@
             "show_gift_card_recipient": true,
             "elegant_button": true,
             "add_to_cart_label": ""
+          }
+        },
+        "collapsible_tab_matsz1": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Materials & Size",
+            "icon": "ruler",
+            "content": "<ul><li><strong>Material:</strong> 304 stainless steel with a vacuum-plated gold, silver or rose gold colour finish, designed to last. Not solid gold or silver.</li><li><strong>Water:</strong> Doesn't rust and copes with everyday water such as washing your hands, rain or sweat.</li><li><strong>Paw Charms:</strong> About 16 mm each, set along a fine cable chain.</li><li><strong>Chain:</strong> 15 cm cable chain with a 5 cm extension chain.</li><li><strong>Clasp:</strong> Spring-ring clasp.</li><li><strong>Fit:</strong> Adjustable, made for standard women's wrists. Fits wrists from 13 to 18 cm (5.1 to 7.1 in).</li><li><strong>Small Wrist:</strong> 13 to 14 cm (5.1 to 5.5 in): bracelet length 15 to 16 cm (5.9 to 6.3 in), clasp near the big round ring.</li><li><strong>Average Wrist:</strong> 15 to 16 cm (5.9 to 6.3 in): bracelet length 17 to 18 cm (6.7 to 7.1 in), clasp on a link in the middle.</li><li><strong>Large Wrist:</strong> 17 to 18 cm (6.7 to 7.1 in): bracelet length 19 to 20 cm (7.5 to 7.9 in), clasp on the last links.</li><li><strong>Too Long?:</strong> You can remove a few links to fit your wrist.</li></ul>",
+            "page": ""
           }
         },
         "collapsible_tab_8ncE3A": {
@@ -194,15 +207,6 @@
             "media_3_video_url": "",
             "media_3_position": 3,
             "media_autoplay": true
-          }
-        },
-        "collapsible_tab_matsz1": {
-          "type": "collapsible_tab",
-          "settings": {
-            "heading": "Materials & Size",
-            "icon": "ruler",
-            "content": "<ul><li><strong>Material:</strong> 304 stainless steel with a vacuum-plated gold, silver or rose gold colour finish, designed to last. Not solid gold or silver.</li><li><strong>Water:</strong> Doesn't rust and copes with everyday water such as washing your hands, rain or sweat.</li><li><strong>Paw Charms:</strong> About 16 mm each, set along a fine cable chain.</li><li><strong>Chain:</strong> 15 cm cable chain with a 5 cm extension chain.</li><li><strong>Clasp:</strong> Spring-ring clasp.</li><li><strong>Fit:</strong> Adjustable, made for standard women's wrists. Fits wrists from 13 to 18 cm (5.1 to 7.1 in).</li><li><strong>Small Wrist:</strong> 13 to 14 cm (5.1 to 5.5 in): bracelet length 15 to 16 cm (5.9 to 6.3 in), clasp near the big round ring.</li><li><strong>Average Wrist:</strong> 15 to 16 cm (5.9 to 6.3 in): bracelet length 17 to 18 cm (6.7 to 7.1 in), clasp on a link in the middle.</li><li><strong>Large Wrist:</strong> 17 to 18 cm (6.7 to 7.1 in): bracelet length 19 to 20 cm (7.5 to 7.9 in), clasp on the last links.</li><li><strong>Too Long?:</strong> You can remove a few links to fit your wrist.</li></ul>",
-            "page": ""
           }
         }
       },
@@ -355,6 +359,8 @@
         "ai_gen_block_3ae7b4f_fG8eP8": {
           "type": "ai_gen_block_3ae7b4f",
           "settings": {
+            "image": "shopify://shop_images/Warm_Living_Room_Portrait_with_Beagle.png",
+            "mobile_image": "shopify://shop_images/Warm_Living_Room_Portrait_with_Beagle.png",
             "eyebrow": "Made to hold close",
             "heading": "Little Paws, Forever in Your Heart",
             "body": "<p>Imagine their smile when they see their pet's name on their wrist. It's more than a bracelet, it's a reminder of unconditional love they can carry every day.</p>",
